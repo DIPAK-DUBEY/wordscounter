@@ -1,0 +1,17 @@
+{
+  "name": "wordsginti",
+  "version": "1.0.0",
+  "description": "CLI tool to count words in a file",
+  "main": "WordsCount.js",
+  "type": "module",
+  "bin": {
+    "wordsginti": "./WordsCount.js"
+  },
+  "keywords": [
+    "cli",
+    "wordcount",
+    "nodejs"
+  ],
+  "author": "Dipak Dubey",
+  "license": "ISC"
+}
